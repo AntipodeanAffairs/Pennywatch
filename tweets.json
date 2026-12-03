@@ -1,15 +1,39 @@
 {
-  "generated_at": "2026-12-02T15:59:33.756046+00:00",
+  "generated_at": "2026-12-03T20:28:49.099041+00:00",
   "methodology_version": "1.5.4",
   "source_handle": "@SenatorWong",
   "since": "2022-06-01T00:00:00Z",
-  "tweet_count_raw": 411,
-  "tweet_count_classified": 405,
+  "tweet_count_raw": 416,
+  "tweet_count_classified": 406,
   "tweet_count_manual": 0,
   "count_by_source": {
-    "x": 405
+    "x": 406
   },
   "tweets": [
+    {
+      "id": "2128375563085905949",
+      "url": "https://x.com/SenatorWong/status/2128375563085905949",
+      "source": "x",
+      "created_at": "2026-12-03T06:27:32.000Z",
+      "text": "The scenes from Kyiv are another reminder of the human cost of Russia’s illegal and unjustified invasion. We are horrified by the further loss of life and Russia’s disregard for civilians and foreign missions.\n\nAustralia remains steadfast in its support and stands with Ukraine. https://t.co/aZSnFwsyQU",
+      "tone": "positive",
+      "severity": null,
+      "warmth": "Solidarity",
+      "targets": [
+        "Ukraine"
+      ],
+      "critical_targets": [],
+      "positive_targets": [
+        "Ukraine"
+      ],
+      "non_state_targets": [],
+      "critical_non_state": [],
+      "positive_non_state": [],
+      "matched_triggers": [
+        "\\bstands? with\\b"
+      ],
+      "needs_review": false
+    },
     {
       "id": "2125118997431832642",
       "url": "https://x.com/SenatorWong/status/2125118997431832642",

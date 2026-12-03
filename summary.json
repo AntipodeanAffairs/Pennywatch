@@ -1,7 +1,7 @@
 {
-  "total_classified": 405,
+  "total_classified": 406,
   "total_critical": 150,
-  "total_positive": 283,
+  "total_positive": 284,
   "total_mixed": 28,
   "by_country": {
     "Russia": 44,
@@ -197,7 +197,7 @@
   },
   "positive_by_country": {
     "Indonesia": 31,
-    "Ukraine": 22,
+    "Ukraine": 23,
     "United Kingdom": 20,
     "Japan": 17,
     "India": 17,
@@ -240,8 +240,8 @@
     "Egypt": 1
   },
   "positive_by_warmth": {
+    "Solidarity": 51,
     "Commend": 75,
-    "Solidarity": 50,
     "Endorse": 76,
     "Appreciate": 82
   },
@@ -288,9 +288,16 @@
     "2026-08": 8,
     "2026-09": 3,
     "2026-10": 11,
-    "2026-11": 2
+    "2026-11": 2,
+    "2026-12": 1
   },
   "positive_by_country_warmth": {
+    "Ukraine": {
+      "Solidarity": 16,
+      "Endorse": 4,
+      "Commend": 1,
+      "Appreciate": 2
+    },
     "Singapore": {
       "Commend": 3,
       "Appreciate": 5,
@@ -345,12 +352,6 @@
     "Cook Islands": {
       "Endorse": 2,
       "Appreciate": 1
-    },
-    "Ukraine": {
-      "Endorse": 4,
-      "Solidarity": 15,
-      "Commend": 1,
-      "Appreciate": 2
     },
     "Afghanistan": {
       "Solidarity": 5,
@@ -493,38 +494,38 @@
     "Belarus": -4,
     "Iraq": -3,
     "Myanmar": -3,
-    "Yemen": -2,
     "Saudi Arabia": -2,
+    "Yemen": -2,
     "Qatar": -1,
     "Syria": -1,
-    "United Arab Emirates": 0,
-    "European Union": 0,
-    "Venezuela": 0,
-    "Afghanistan": 0,
     "China": 0,
-    "Samoa": 1,
-    "Egypt": 1,
+    "United Arab Emirates": 0,
+    "Afghanistan": 0,
+    "Venezuela": 0,
+    "European Union": 0,
     "Türkiye": 1,
-    "France": 3,
+    "Egypt": 1,
+    "Samoa": 1,
     "Cook Islands": 3,
+    "France": 3,
     "Kiribati": 3,
-    "Jordan": 4,
     "Palestine": 4,
-    "Sudan": 6,
+    "Jordan": 4,
     "Philippines": 6,
+    "Germany": 6,
     "Canada": 6,
     "Vietnam": 6,
     "Papua New Guinea": 6,
-    "Germany": 6,
-    "New Zealand": 7,
-    "Solomon Islands": 7,
+    "Sudan": 6,
+    "South Korea": 7,
+    "Tonga": 7,
     "Fiji": 7,
     "Tuvalu": 7,
     "Thailand": 7,
-    "Tonga": 7,
-    "South Korea": 7,
-    "Ukraine": 8,
+    "Solomon Islands": 7,
+    "New Zealand": 7,
     "Vanuatu": 8,
+    "Ukraine": 9,
     "Malaysia": 10,
     "Singapore": 11,
     "United Kingdom": 13,
