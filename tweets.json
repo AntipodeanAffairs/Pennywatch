@@ -1,15 +1,40 @@
 {
-  "generated_at": "2026-12-15T14:56:27.898583+00:00",
+  "generated_at": "2026-12-16T09:09:08.284036+00:00",
   "methodology_version": "1.5.4",
   "source_handle": "@SenatorWong",
   "since": "2022-06-01T00:00:00Z",
-  "tweet_count_raw": 429,
-  "tweet_count_classified": 409,
+  "tweet_count_raw": 424,
+  "tweet_count_classified": 410,
   "tweet_count_manual": 0,
   "count_by_source": {
-    "x": 409
+    "x": 410
   },
   "tweets": [
+    {
+      "id": "2133021209726206376",
+      "url": "https://x.com/SenatorWong/status/2133021209726206376",
+      "source": "x",
+      "created_at": "2026-12-16T02:07:40.000Z",
+      "text": "Thank you to Prime Minister Xanana Gusmão for hosting me in Timor-Leste and for our productive discussions this morning.\n\nAustralia is proud to be Timor-Leste’s largest development and security partner, and our two countries share an ambitious vision for our partnership. https://t.co/4Hm969mrxz",
+      "tone": "positive",
+      "severity": null,
+      "warmth": "Commend",
+      "targets": [
+        "Timor-Leste"
+      ],
+      "critical_targets": [],
+      "positive_targets": [
+        "Timor-Leste"
+      ],
+      "non_state_targets": [],
+      "critical_non_state": [],
+      "positive_non_state": [],
+      "matched_triggers": [
+        "\\bthank(s|ed|ing)?\\b",
+        "\\bproud (to|of)\\b"
+      ],
+      "needs_review": false
+    },
     {
       "id": "2132761032691212707",
       "url": "https://x.com/SenatorWong/status/2132761032691212707",
