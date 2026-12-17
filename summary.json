@@ -1,7 +1,7 @@
 {
-  "total_classified": 410,
+  "total_classified": 411,
   "total_critical": 150,
-  "total_positive": 288,
+  "total_positive": 289,
   "total_mixed": 28,
   "by_country": {
     "Russia": 44,
@@ -204,11 +204,11 @@
     "India": 17,
     "Singapore": 11,
     "Malaysia": 10,
+    "South Korea": 9,
     "Israel": 9,
     "Canada": 9,
     "Iran": 8,
     "Vanuatu": 8,
-    "South Korea": 8,
     "Thailand": 8,
     "Russia": 8,
     "Tuvalu": 7,
@@ -240,10 +240,10 @@
     "Egypt": 1
   },
   "positive_by_warmth": {
+    "Endorse": 77,
     "Commend": 76,
     "Appreciate": 85,
-    "Solidarity": 51,
-    "Endorse": 76
+    "Solidarity": 51
   },
   "positive_by_month": {
     "2023-04": 4,
@@ -289,9 +289,14 @@
     "2026-09": 3,
     "2026-10": 11,
     "2026-11": 2,
-    "2026-12": 5
+    "2026-12": 6
   },
   "positive_by_country_warmth": {
+    "South Korea": {
+      "Endorse": 2,
+      "Appreciate": 5,
+      "Solidarity": 2
+    },
     "Timor-Leste": {
       "Commend": 6,
       "Appreciate": 3,
@@ -401,11 +406,6 @@
       "Endorse": 1,
       "Solidarity": 1
     },
-    "South Korea": {
-      "Appreciate": 5,
-      "Endorse": 1,
-      "Solidarity": 2
-    },
     "Lebanon": {
       "Commend": 1,
       "Endorse": 1,
@@ -501,38 +501,38 @@
     "Qatar": -1,
     "Venezuela": 0,
     "United Arab Emirates": 0,
-    "China": 0,
     "Afghanistan": 0,
+    "China": 0,
     "European Union": 0,
     "Egypt": 1,
-    "Türkiye": 1,
     "Samoa": 1,
-    "Kiribati": 3,
+    "Türkiye": 1,
     "Cook Islands": 3,
     "France": 3,
-    "Palestine": 4,
+    "Kiribati": 3,
     "Jordan": 4,
+    "Palestine": 4,
     "Philippines": 6,
-    "Canada": 6,
+    "Germany": 6,
     "Vietnam": 6,
+    "Canada": 6,
     "Papua New Guinea": 6,
     "Sudan": 6,
-    "Germany": 6,
-    "Thailand": 7,
-    "Tonga": 7,
-    "Fiji": 7,
     "New Zealand": 7,
-    "Tuvalu": 7,
     "Solomon Islands": 7,
-    "South Korea": 7,
+    "Fiji": 7,
+    "Tuvalu": 7,
+    "Tonga": 7,
+    "Thailand": 7,
+    "South Korea": 8,
     "Vanuatu": 8,
     "Ukraine": 9,
     "Malaysia": 10,
     "Singapore": 11,
     "United Kingdom": 13,
     "India": 16,
-    "Timor-Leste": 17,
     "Japan": 17,
+    "Timor-Leste": 17,
     "Indonesia": 29
   },
   "needs_review": 25

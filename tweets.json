@@ -1,15 +1,39 @@
 {
-  "generated_at": "2026-12-17T01:21:00.192012+00:00",
+  "generated_at": "2026-12-17T23:28:18.593495+00:00",
   "methodology_version": "1.5.4",
   "source_handle": "@SenatorWong",
   "since": "2022-06-01T00:00:00Z",
-  "tweet_count_raw": 424,
-  "tweet_count_classified": 410,
+  "tweet_count_raw": 425,
+  "tweet_count_classified": 411,
   "tweet_count_manual": 0,
   "count_by_source": {
-    "x": 410
+    "x": 411
   },
   "tweets": [
+    {
+      "id": "2133460563229638944",
+      "url": "https://x.com/SenatorWong/status/2133460563229638944",
+      "source": "x",
+      "created_at": "2026-12-17T07:13:30.000Z",
+      "text": "Congratulations to Lim Woong-soon on your appointment as the Republic of Korea's Foreign Minister.\n\nAustralia and Korea are close friends and partners. I look forward to working with you to build on our comprehensive strategic partnership.",
+      "tone": "positive",
+      "severity": null,
+      "warmth": "Endorse",
+      "targets": [
+        "South Korea"
+      ],
+      "critical_targets": [],
+      "positive_targets": [
+        "South Korea"
+      ],
+      "non_state_targets": [],
+      "critical_non_state": [],
+      "positive_non_state": [],
+      "matched_triggers": [
+        "\\bcongratulat(e|es|ed|ing|ions)\\b"
+      ],
+      "needs_review": false
+    },
     {
       "id": "2133021209726206376",
       "url": "https://x.com/SenatorWong/status/2133021209726206376",
